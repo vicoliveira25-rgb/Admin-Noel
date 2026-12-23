@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Noel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,300;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header class="cabecera">
+        <h1 class="logo">
+            <img class="logo-icono" src="img/img/papa-noel.png" alt="">
+            Admin Noel
+        </h1>
+        <p class="contador">6 regalos</p>
+    </header>
+
+    <main class="principal">
+        <aside class="formulario">
+            <h2 class="titulo">Nuevo regalo</h2>
+            <div class="subir">
+                <img class="subir-icono" src="img/img/camara.png" alt="">
+                <p>Subir imagen</p>
+            </div>
+            <input class="campo" type="text" placeholder="Nombre del regalo">
+            <select class="campo">
+                <option>Categoria</option>
+                <option>Juguetes</option>
+                <option>Tecnología</option>
+                <option>Libros</option>
+                <option>Ropa</option>
+                <option>Deportes</option>
+                <option>Juegos de mesa</option>
+            </select>
+            <button class="boton">Añadir</button>
+        </aside>
+
+        <section class="panel">
+            <div class="barra-filtros">
+                <div class="buscador">
+                    <img class="lupa" src="img/img/lupa.png" alt="">
+                    <input class="buscar" type="text" placeholder="Buscar por nombre...">
+                </div>
+                <select class="filtro-categoria">
+                    <option>Todas</option>
+                    <option>Juguetes</option>
+                    <option>Tecnología</option>
+                    <option>Libros</option>
+                    <option>Ropa</option>
+                    <option>Deportes</option>
+                    <option>Juegos de mesa</option>
+                </select>
+            </div>
+
+            <div class="grid-tarjetas">
+                <article class="tarjeta">
+                    <div class="foto">
+                        <img class="regalo" src="img/img/tren.png" alt="">
+                    </div>
+                    <div class="info">
+                        <h3 class="nombre">Tren de madera</h3>
+                        <div class="pie">
+                            <span class="chip juguetes">Juguetes</span>
+                            <button class="borrar">
+                                <img class="equis" src="img/img/borrar.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="foto">
+                        <img class="regalo" src="img/img/consola.png" alt="">
+                    </div>
+                    <div class="info">
+                        <h3 class="nombre">Consola</h3>
+                        <div class="pie">
+                            <span class="chip tecnologia">Tecnología</span>
+                            <button class="borrar">
+                                <img class="equis" src="img/img/borrar.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="foto">
+                        <img class="regalo" src="img/img/libros.png" alt="">
+                    </div>
+                    <div class="info">
+                        <h3 class="nombre">Cuentos</h3>
+                        <div class="pie">
+                            <span class="chip libros">Libros</span>
+                            <button class="borrar">
+                                <img class="equis" src="img/img/borrar.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="foto">
+                        <img class="regalo" src="img/img/bufanda.png" alt="">
+                    </div>
+                    <div class="info">
+                        <h3 class="nombre">Bufanda</h3>
+                        <div class="pie">
+                            <span class="chip ropa">Ropa</span>
+                            <button class="borrar">
+                                <img class="equis" src="img/img/borrar.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="foto">
+                        <img class="regalo" src="img/img/balon.png" alt="">
+                    </div>
+                    <div class="info">
+                        <h3 class="nombre">Balón</h3>
+                        <div class="pie">
+                            <span class="chip deportes">Deportes</span>
+                            <button class="borrar">
+                                <img class="equis" src="img/img/borrar.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <div class="foto">
+                        <img class="regalo" src="img/img/dado.png" alt="">
+                    </div>
+                    <div class="info">
+                        <h3 class="nombre">Parchís</h3>
+                        <div class="pie">
+                            <span class="chip mesa">Juegos de mesa</span>
+                            <button class="borrar">
+                                <img class="equis" src="img/img/borrar.svg" alt="">
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
